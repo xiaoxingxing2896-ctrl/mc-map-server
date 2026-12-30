@@ -132,6 +132,11 @@
           "slug": "command/login",
           "label": "login",
           "short": "login"
+        },
+        {
+          "slug": "command/home-homes",
+          "label": "home和homes",
+          "short": "home和homes"
         }
       ]
     }
