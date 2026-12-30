@@ -34,6 +34,11 @@
           "slug": "start/05-where-to-ask",
           "label": "05 去哪问人",
           "short": "05 提问"
+        },
+        {
+          "slug": "start/tpahere",
+          "label": "tpahere",
+          "short": "tpahere"
         }
       ]
     },
