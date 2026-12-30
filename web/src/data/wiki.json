@@ -127,6 +127,11 @@
           "slug": "command/register",
           "label": "register",
           "short": "register"
+        },
+        {
+          "slug": "command/login",
+          "label": "login",
+          "short": "login"
         }
       ]
     }
