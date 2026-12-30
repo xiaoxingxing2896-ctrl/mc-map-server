@@ -152,6 +152,11 @@
           "slug": "command/tpa",
           "label": "tpa",
           "short": "tpa"
+        },
+        {
+          "slug": "command/tpahere",
+          "label": "tpahere",
+          "short": "tpahere"
         }
       ]
     }
