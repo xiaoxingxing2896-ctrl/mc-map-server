@@ -122,6 +122,11 @@
           "slug": "command/index",
           "label": "服务器指令",
           "short": "服务器指令"
+        },
+        {
+          "slug": "command/login",
+          "label": "login",
+          "short": "login"
         }
       ]
     }
