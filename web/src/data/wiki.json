@@ -142,6 +142,11 @@
           "slug": "command/setwarp",
           "label": "setwarp(管理)",
           "short": "setwarp(管理)"
+        },
+        {
+          "slug": "command/sethome",
+          "label": "sethome",
+          "short": "sethome"
         }
       ]
     }
