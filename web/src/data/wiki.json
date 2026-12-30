@@ -120,7 +120,7 @@
       "pages": [
         {
           "slug": "command/index",
-          "label": "服务器指令",
+          "label": "warp",
           "short": "服务器指令"
         },
         {
