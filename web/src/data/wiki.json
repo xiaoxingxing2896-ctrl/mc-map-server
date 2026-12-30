@@ -124,11 +124,6 @@
           "short": "warp"
         },
         {
-          "slug": "command/login",
-          "label": "login",
-          "short": "login"
-        },
-        {
           "slug": "command/register",
           "label": "register",
           "short": "register"
