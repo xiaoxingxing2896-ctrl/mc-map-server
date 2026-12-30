@@ -147,6 +147,11 @@
           "slug": "command/sethome",
           "label": "sethome",
           "short": "sethome"
+        },
+        {
+          "slug": "command/tpa",
+          "label": "tpa",
+          "short": "tpa"
         }
       ]
     }
