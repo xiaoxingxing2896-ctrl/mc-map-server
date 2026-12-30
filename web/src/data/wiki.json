@@ -137,6 +137,11 @@
           "slug": "command/home-homes",
           "label": "home和homes",
           "short": "home和homes"
+        },
+        {
+          "slug": "command/setwarp",
+          "label": "setwarp(管理)",
+          "short": "setwarp(管理)"
         }
       ]
     }
