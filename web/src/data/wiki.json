@@ -150,7 +150,7 @@
         },
         {
           "slug": "command/tpa",
-          "label": "tpa",
+          "label": "tpa和tpahere",
           "short": "tpa"
         }
       ]
