@@ -121,7 +121,7 @@
         {
           "slug": "command/index",
           "label": "warp",
-          "short": "服务器指令"
+          "short": "warp"
         },
         {
           "slug": "command/login",
