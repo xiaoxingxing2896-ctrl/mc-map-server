@@ -112,6 +112,18 @@
           "short": "反馈"
         }
       ]
+    },
+    {
+      "key": "command",
+      "label": "服务器指令",
+      "tag": "COMMAND",
+      "pages": [
+        {
+          "slug": "command/index",
+          "label": "服务器指令",
+          "short": "服务器指令"
+        }
+      ]
     }
   ]
 }
