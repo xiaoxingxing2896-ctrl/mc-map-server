@@ -177,8 +177,8 @@
         },
         {
           "slug": "ne/line",
-          "label": "线路概况",
-          "short": "line"
+          "label": "站点概况",
+          "short": "sta"
         }
       ]
     }
