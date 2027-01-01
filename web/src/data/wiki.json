@@ -179,6 +179,11 @@
           "slug": "ne/line",
           "label": "站点概况",
           "short": "sta"
+        },
+        {
+          "slug": "ne/map",
+          "label": "图示与告示牌简介",
+          "short": "map"
         }
       ]
     }
