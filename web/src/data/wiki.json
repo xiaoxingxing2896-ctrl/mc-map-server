@@ -167,8 +167,8 @@
       "pages": [
         {
           "slug": "ne/index",
-          "label": "地狱交通",
-          "short": "1"
+          "label": "简介",
+          "short": "简介"
         },
         {
           "slug": "ne/overview",
